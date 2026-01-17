@@ -185,7 +185,7 @@ To exercise these rights, please contact us using the information below.
 
 If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
 
-**Email:** antonamirkamal1@gmail.com
+**Email:** ouafaelabassi@gmail.com
 
 **App Name:** VocaBuilderAI
 
