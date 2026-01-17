@@ -20,14 +20,17 @@ By using VocaBuilderAI, you agree to the collection and use of information in ac
 
 **API Keys (Optional):**
 When you choose to enhance your experience, you may provide:
-- Gemini API credentials (for AI-powered features)
-- Claude API credentials (optional)
-- ChatGPT API credentials (optional)
-- Qwen API credentials (optional)
-- Custom API endpoints and credentials (optional)
+- API credentials for paid AI services (Claude, ChatGPT, Qwen, Gemini, or custom APIs)
 - Giphy API credentials (for GIF generation in flashcards)
 
-**Important:** API keys are stored locally on your device only and are never transmitted to our servers. We do not have access to your API credentials.
+**Free AI Models:**
+The App provides access to free AI models through OpenRouter without requiring your own API key:
+- Google Gemma 3 models (4B, 12B)
+- Google Gemma 3n models (2B, 4B)
+- MoonshotAI Kimi K2 0711
+- Meta Llama 3.1 405B Instruct
+
+**Important:** API keys for paid services are stored locally on your device only and are never transmitted to our servers. We do not have access to your API credentials.
 
 ### Automatically Collected Information
 
@@ -63,7 +66,8 @@ We use the collected information for the following purposes:
 - Enable backup and restore functionality for your data
 
 **AI Integration:**
-- Facilitate connections to AI services (Gemini, Claude, ChatGPT, Qwen) using your provided API keys
+- Provide free access to AI models through OpenRouter (Gemma 3, Gemma 3n, Kimi K2, Llama 3.1)
+- Facilitate connections to paid AI services (Gemini, Claude, ChatGPT, Qwen, custom APIs) using your provided API keys
 - Generate intelligent flashcards and learning materials
 - Provide AI-powered vocabulary explanations and examples
 
@@ -83,16 +87,33 @@ All your learning data, including flashcards, progress, and API credentials, are
 
 ### Third-Party Services
 
+### Third-Party Services
+
+**Free AI Services via OpenRouter:**
+
+When you use the free AI models, your vocabulary content is processed through OpenRouter, which provides access to:
+- **Google Gemma 3 models** (4B, 12B): Multimodal models supporting vision-language input, 128k context, 140+ languages
+- **Google Gemma 3n models** (2B, 4B): Efficient models optimized for mobile and low-resource devices, supporting multimodal inputs
+- **MoonshotAI Kimi K2 0711**: Large-scale MoE model with 128k context, optimized for reasoning and code synthesis
+- **Meta Llama 3.1 405B Instruct**: High-performance model with 128k context for dialogue use cases
+
+These free services are subject to OpenRouter's Privacy Policy and the respective model providers' terms of use.
+
+**Paid AI Services (When You Provide API Keys):**
+
 When you use your own API keys, the App connects directly to third-party services:
 
 - **Google Gemini API:** Subject to Google's Privacy Policy
 - **Anthropic Claude API:** Subject to Anthropic's Privacy Policy
 - **OpenAI ChatGPT API:** Subject to OpenAI's Privacy Policy
 - **Qwen API:** Subject to Alibaba Cloud's Privacy Policy
-- **Giphy API:** Subject to Giphy's Privacy Policy
 - **Custom APIs:** Subject to the respective service provider's privacy policy
 
-**Important:** When you use these services, your content (such as vocabulary words and context) is sent to these third-party AI providers for processing. Please review their respective privacy policies to understand how they handle your data.
+**Media Services:**
+
+- **Giphy API:** Subject to Giphy's Privacy Policy (when you provide credentials)
+
+**Important:** When you use these services (both free and paid), your content (such as vocabulary words and context) is sent to these third-party AI providers for processing. Please review their respective privacy policies to understand how they handle your data.
 
 ### Security Measures
 
@@ -120,7 +141,18 @@ VocaBuilderAI is not intended for children under the age of 13. We do not knowin
 
 ### AI Services
 
-When you provide API keys for AI services, you are directly connecting to those services. We act only as a conduit:
+### AI Services
+
+**Free AI Models:**
+
+The App provides free access to several AI models through OpenRouter without requiring your own API key. When you use these free models, we act only as a conduit:
+- We do not store copies of your AI-generated content on external servers
+- We do not monitor or analyze your interactions with AI services
+- Content sent to AI services is governed by OpenRouter's privacy policy and the respective model providers' terms
+
+**Paid AI Services:**
+
+When you provide API keys for paid AI services, you are directly connecting to those services. We act only as a conduit:
 - We do not store copies of your AI-generated content on external servers
 - We do not monitor or analyze your interactions with AI services
 - Content sent to AI services is governed by their respective privacy policies
