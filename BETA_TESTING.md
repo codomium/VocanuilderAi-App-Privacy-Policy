@@ -6,8 +6,10 @@
 
 **Help us build the future of AI-powered vocabulary learning!**
 
-[![Join Testing](https://img.shields.io/badge/Join-Beta_Testing-brightgreen?style=for-the-badge)](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1)
-[![Google Group](https://img.shields.io/badge/Join-Testers_Community-blue?style=for-the-badge)](https://groups.google.com/g/vocabuilderai)
+> **⚠️ IMPORTANT**: To join beta testing, you **MUST** [join our Google Group](https://groups.google.com/g/vocabuilderai) **FIRST**. The beta app link won't work without group membership!
+
+[![Join Group FIRST](https://img.shields.io/badge/Step_1-Join_Google_Group-red?style=for-the-badge)](https://groups.google.com/g/vocabuilderai)
+[![Then Get App](https://img.shields.io/badge/Step_2-Get_Beta_App-brightgreen?style=for-the-badge)](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1)
 
 </div>
 
@@ -65,20 +67,33 @@ We're looking for feedback on:
 
 ---
 
-## 🚀 How to Join (3 Easy Steps!)
+## 🚀 How to Join (2 Easy Steps!)
 
-### Step 1: Join the Beta Program
+**⚠️ IMPORTANT: You MUST complete Step 1 before Step 2 will work!**
 
-1. **Click here**: [Join Beta Testing](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1)
-2. **Accept the invitation** on Google Play
-3. **Download the app** from the Play Store
-4. **That's it!** You're now a beta tester 🎉
+### Step 1: Join Our Google Group (REQUIRED FIRST!)
 
-### Step 2: Join Our Community
+This step is **required** - the beta link won't work without it!
 
-1. **Join the Google Group**: [VocaBuilderAI Testers](https://groups.google.com/g/vocabuilderai)
-2. **Introduce yourself** (optional but appreciated!)
-3. **Stay updated** on new features and updates
+1. **Click here**: [Join VocaBuilderAI Testers Group](https://groups.google.com/g/vocabuilderai)
+2. **Click "Join group"** or "Ask to join group"
+3. **You'll be added automatically!** ✅
+
+**Why?** Google Play beta testing requires group membership to access the app.
+
+### Step 2: Get the Beta App (Right After Joining!)
+
+**Now the link will work!** 🎉
+
+1. **Click here**: [Get Beta App](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1)
+2. **Accept the beta invitation** on Google Play
+3. **Download the app** from Play Store
+4. **Start testing!** 🎉
+
+**Trouble?** If the beta link says "Not available":
+- Make sure you completed Step 1 (joined the Google Group)
+- Refresh the page or try again in 1-2 minutes
+- Check you're logged in with the same Google account
 
 ### Step 3: Start Testing & Share Feedback
 
@@ -273,9 +288,11 @@ Found VocaBuilderAI helpful? Share with others!
 
 <div align="center">
 
-### 👉 [Join Beta Testing Now!](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1) 👈
+### 👉 Step 1: [Join Google Group FIRST!](https://groups.google.com/g/vocabuilderai) 👈
 
-### 👥 [Join Our Community](https://groups.google.com/g/vocabuilderai) 👥
+*(Automatic - no waiting!)*
+
+### 👉 Step 2: [Then Get Beta App](https://play.google.com/apps/test/com.Education.VocaBuilderAI/1) 👈
 
 ---
 
