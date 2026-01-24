@@ -10,6 +10,8 @@
 
 [Features](#-features) • [Getting Started](#-getting-started) • [Documentation](#-documentation) • [Screenshots](#-screenshots) • [Contributing](#-contributing)
 
+![Home Screen](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/Home.png?raw=true)
+
 </div>
 
 ---
@@ -61,8 +63,8 @@
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/gogobest/VocabulariesBuilder-.git
-   cd VocabulariesBuilder-
+   git clone https://github.com/codomium/VocanuilderAi.git
+   cd VocanuilderAi
    ```
 
 2. **Install dependencies**
@@ -139,17 +141,25 @@
 
 ## 📱 Screenshots
 
-> *(Add screenshots of your app here)*
-
 <div align="center">
 
-| Home Screen | Add Word | Games |
-|-------------|----------|-------|
-| ![Home](screenshots/home.png) | ![Add](screenshots/add-word.png) | ![Games](screenshots/games.png) |
+### Main Features
 
-| Media Learning | Tutorial | Settings |
-|----------------|----------|----------|
-| ![Media](screenshots/media.png) | ![Tutorial](screenshots/tutorial.png) | ![Settings](screenshots/settings.png) |
+| Home Screen | Settings | Flashcards |
+|-------------|----------|------------|
+| ![Home](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/Home.png?raw=true) | ![Settings](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/Settings.png?raw=true) | ![Front Card](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/FrontFlashCard.png?raw=true) |
+
+### Practice Games
+
+| Synonyms Game | Antonyms Game | Flashcard Back |
+|---------------|---------------|----------------|
+| ![Synonyms](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/MarkedSynonymsGame.png?raw=true) | ![Antonyms](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/MarkedAntonymsGame.png?raw=true) | ![Back Card](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/BackFlashcards.png?raw=true) |
+
+### Media Learning
+
+| Subtitle Learning | ePub Books | Review & Questions |
+|-------------------|------------|-------------------|
+| ![Subtitles](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/SubtitleLearning.png?raw=true) | ![ePub](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/EpubBooksLearning.png?raw=true) | ![Review](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/ReviewHilightsAndQuestion.png?raw=true) |
 
 </div>
 
@@ -194,7 +204,7 @@ Contributions are welcome! Here's how you can help:
 
 ### Reporting Bugs
 
-1. Check if the bug already exists in [Issues](https://github.com/gogobest/VocabulariesBuilder-/issues)
+1. Check if the bug already exists in [Issues](https://github.com/codomium/VocanuilderAi/issues)
 2. Create a new issue with:
    - Clear title
    - Steps to reproduce
@@ -204,7 +214,7 @@ Contributions are welcome! Here's how you can help:
 
 ### Suggesting Features
 
-1. Open a [Discussion](https://github.com/gogobest/VocabulariesBuilder-/discussions)
+1. Open a [Discussion](https://github.com/codomium/VocanuilderAi/discussions)
 2. Describe the feature
 3. Explain why it would be useful
 4. Provide examples
@@ -227,9 +237,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👨‍💻 Author
 
-**gogobest**
+**codomium**
 
-- GitHub: [@gogobest](https://github.com/gogobest)
+- GitHub: [@codomium](https://github.com/codomium)
 
 ---
 
@@ -248,8 +258,8 @@ Need help? Here's how to get support:
 
 - **User Guide**: [USER_GUIDE.md](USER_GUIDE.md)
 - **In-App Tutorial**: Tap the ? icon on Home screen
-- **GitHub Issues**: [Report bugs](https://github.com/gogobest/VocabulariesBuilder-/issues)
-- **Discussions**: [Ask questions](https://github.com/gogobest/VocabulariesBuilder-/discussions)
+- **GitHub Issues**: [Report bugs](https://github.com/codomium/VocanuilderAi/issues)
+- **Discussions**: [Ask questions](https://github.com/codomium/VocanuilderAi/discussions)
 
 ---
 
