@@ -2,13 +2,13 @@
 
 <div align="center">
 
-![Platform](https://img.shields.io/badge/Platform-Flutter-blue)
-![Version](https://img.shields.io/badge/Version-1.0.0-green)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![Platform](https://img.shields.io/badge/Platform-Android-green)
+![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Free](https://img.shields.io/badge/Free-100%25-brightgreen)
 
 **Learn vocabulary smarter with AI assistance**
 
-[Features](#-features) • [Getting Started](#-getting-started) • [Documentation](#-documentation) • [Screenshots](#-screenshots) • [Contributing](#-contributing)
+[Features](#-features) • [Getting Started](#-getting-started) • [Documentation](#-documentation) • [Screenshots](#-screenshots) • [Support](#-support)
 
 ![Home Screen](https://github.com/codomium/VocanuilderAi/blob/main/screenshots/Home.png?raw=true)
 
@@ -198,40 +198,16 @@ lib/
 
 ---
 
-## 🤝 Contributing
+## 🆓 Free App
 
-Contributions are welcome! Here's how you can help:
+VocaBuilderAI is **100% free** to use! 
 
-### Reporting Bugs
+- ✅ No subscription required
+- ✅ No in-app purchases
+- ✅ Free AI options available (Gemini, OpenRouter free models)
+- ✅ All features unlocked
 
-1. Check if the bug already exists in [Issues](https://github.com/codomium/VocanuilderAi/issues)
-2. Create a new issue with:
-   - Clear title
-   - Steps to reproduce
-   - Expected vs actual behavior
-   - Screenshots (if applicable)
-   - Device/OS information
-
-### Suggesting Features
-
-1. Open a [Discussion](https://github.com/codomium/VocanuilderAi/discussions)
-2. Describe the feature
-3. Explain why it would be useful
-4. Provide examples
-
-### Pull Requests
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+**Platform**: Android (iOS coming soon based on feedback!)
 
 ---
 
